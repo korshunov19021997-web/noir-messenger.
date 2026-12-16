@@ -1,0 +1,18 @@
+
+{
+  "expo": {
+    "name": "NOIR",
+    "slug": "noir-messenger",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.noir.messenger"
+    },
+    "android": {
+      "package": "com.noir.messenger"
+    }
+  }
+}
